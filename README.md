@@ -42,6 +42,7 @@
 - <img src="https://github.com/agno-agi.png?size=40" width="16" height="16" /> [@agno-agi](https://github.com/agno-agi)
 - <img src="https://github.com/immich-app.png?size=40" width="16" height="16" /> [@immich-app](https://github.com/immich-app)
 - <img src="https://github.com/LazyVim.png?size=40" width="16" height="16" /> [@LazyVim](https://github.com/LazyVim)
+- <img src="https://github.com/stablyai.png?size=40" width="16" height="16" /> [@stablyai](https://github.com/stablyai)
 - <img src="https://github.com/zen-browser.png?size=40" width="16" height="16" /> [@zen-browser](https://github.com/zen-browser)
 - <img src="https://github.com/ghostty-org.png?size=40" width="16" height="16" /> [@ghostty-org](https://github.com/ghostty-org)
 <!-- ORGS:END -->
